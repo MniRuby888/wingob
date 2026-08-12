@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wingo</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: #f4f6f9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .container {
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            text-align: center;
+            max-width: 400px;
+            width: 90%;
+        }
+        h2 { color: #333; margin-bottom: 10px; }
+        p { color: #666; font-size: 14px; line-height: 1.6; margin-bottom: 25px; }
+        .btn-submit {
+            background-color: #0088cc;
+            color: #ffffff;
+            padding: 14px 28px;
+            font-size: 16px;
+            font-weight: bold;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Welcome to Wingo!</h2>
+    <p>Click the button below to access the official channel:</p>
+    
+    <button class="btn-submit" onclick="directRedirect()">Enter</button>
+</div>
+
+<script>
+    function directRedirect() {
+        var encodedUrl = "aHR0cHM6Ly90Lm1lL1dpbkdvX2Z1bkJvdC9HQU1FP3N0YXJ0YXBwPTZiNWMxYzk3YTY3NmZjOTA3ZjRhY2U0OTFjMmRiM2UxNGM4NjdmMDY1MDIwOTQ0N2ZkMWJjZTViM2U1OTY3MzA="; 
+        window.location.href = atob(encodedUrl);
+    }
+</script>
+
+</body>
+</html>
